@@ -626,7 +626,7 @@ Tested on JetPack 7.2.1 (Ubuntu 24.04, CUDA 13.2, Python 3.12), 8 cores, 15.6 GB
 RAM shared with the GPU. PyTorch 2.14 (cu130) works on the Orin's GPU even
 though it warns that sm_87 is not in its arch list; YOLO pose and RAFT run on it.
 
-**Layout on the Orin :**
+**Layout on the Orin:**
 
 | Path | What |
 | --- | --- |
