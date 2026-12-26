@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+results_breathing/
+blood_results.json
+*.pt
+.DS_Store
+runs/
+model_eval/.venv/
+model_eval/cache/
+model_eval/weights/
+
+# Datasets, labels and evaluation outputs (not public)
+*.csv
+model_eval/results/
+*.pt
+*.gguf

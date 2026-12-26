@@ -1,0 +1,7 @@
+# Pipeline (run with ~/mannequin-vs-human/.venv, which has all of these)
+numpy
+opencv-python
+scipy
+pillow
+ultralytics        # YOLO26n-pose; weights in weights/ (fetched on first use)
+mlx-vlm            # Qwen3.5-4B, mlx-community/Qwen3.5-4B-MLX-4bit (Apple silicon)
